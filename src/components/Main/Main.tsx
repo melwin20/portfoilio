@@ -123,11 +123,11 @@ export function Main() {
 
   return (
     <Container>
-      <Particles
+      {/* <Particles
         id="tsparticles"
         particlesLoaded={particlesLoaded}
         options={options}
-      />
+      /> */}
       <Hero></Hero>
       <About></About>
       <Experience></Experience>
